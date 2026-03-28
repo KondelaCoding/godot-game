@@ -1,0 +1,61 @@
+[gd_resource type="TileSet" load_steps=17 format=3 uid="uid://4e5jacx6oywo"]
+
+[ext_resource type="Texture2D" uid="uid://b3gdbi5okjnjb" path="res://assets/environment/props/clouds/Clouds_01.png" id="1_d6qnn"]
+[ext_resource type="Texture2D" uid="uid://cua388pgvb4pg" path="res://assets/environment/props/clouds/Clouds_02.png" id="2_qxaw0"]
+[ext_resource type="Texture2D" uid="uid://cpol4yq3bj0hx" path="res://assets/environment/props/clouds/Clouds_03.png" id="3_2i18v"]
+[ext_resource type="Texture2D" uid="uid://cl6icblwc344w" path="res://assets/environment/props/clouds/Clouds_04.png" id="4_e6iwb"]
+[ext_resource type="Texture2D" uid="uid://dxrl3365orswk" path="res://assets/environment/props/clouds/Clouds_05.png" id="5_taj3f"]
+[ext_resource type="Texture2D" uid="uid://bkh1c6td3k6a3" path="res://assets/environment/props/clouds/Clouds_06.png" id="6_l5def"]
+[ext_resource type="Texture2D" uid="uid://ssees841745i" path="res://assets/environment/props/clouds/Clouds_07.png" id="7_m0hyj"]
+[ext_resource type="Texture2D" uid="uid://dgsr7aaq5mjc6" path="res://assets/environment/props/clouds/Clouds_08.png" id="8_xkeas"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_q658n"]
+texture = ExtResource("1_d6qnn")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_su80w"]
+texture = ExtResource("2_qxaw0")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8aenk"]
+texture = ExtResource("3_2i18v")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0sbqs"]
+texture = ExtResource("4_e6iwb")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ydx0n"]
+texture = ExtResource("5_taj3f")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wookx"]
+texture = ExtResource("6_l5def")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_acmlw"]
+texture = ExtResource("7_m0hyj")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lk7yb"]
+texture = ExtResource("8_xkeas")
+texture_region_size = Vector2i(576, 256)
+0:0/0 = 0
+
+[resource]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_q658n")
+sources/1 = SubResource("TileSetAtlasSource_su80w")
+sources/2 = SubResource("TileSetAtlasSource_8aenk")
+sources/3 = SubResource("TileSetAtlasSource_0sbqs")
+sources/4 = SubResource("TileSetAtlasSource_ydx0n")
+sources/5 = SubResource("TileSetAtlasSource_wookx")
+sources/6 = SubResource("TileSetAtlasSource_acmlw")
+sources/7 = SubResource("TileSetAtlasSource_lk7yb")
